@@ -1,0 +1,18 @@
+{
+  "name": "ai-advanced-risk-control",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@fingerprintjs/fingerprintjs": "^5.1.0",
+    "neo4j-driver": "^6.0.1",
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-force-graph-2d": "^1.29.1"
+  }
+}

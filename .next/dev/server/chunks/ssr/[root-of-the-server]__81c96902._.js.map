@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///D:/01FreeLances_Work/YX/01_AI_Test/Ai_Advanced_Risk_Control/app/page.js"],"sourcesContent":["export default function Home() {\r\n    return (\r\n        <main style={{ padding: '20px', fontFamily: 'sans-serif' }}>\r\n            <h1>AI 反欺诈风控后端模块已启动</h1>\r\n            <p>Neo4j 风控 API 已就绪，请使用 POST 方法 请求 <code>/api/fraud-check</code> 进行测试。</p>\r\n        </main>\r\n    )\r\n}\r\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACpB,qBACI,8OAAC;QAAK,OAAO;YAAE,SAAS;YAAQ,YAAY;QAAa;;0BACrD,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;;oBAAE;kCAAgC,8OAAC;kCAAK;;;;;;oBAAuB;;;;;;;;;;;;;AAG5E"}}]
+}

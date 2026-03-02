@@ -1,0 +1,10 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/fraud-check/route.js")
+R.c("server/chunks/node_modules_next_f6fc05ad._.js")
+R.c("server/chunks/node_modules_neo4j-driver-core_lib_c2d26f36._.js")
+R.c("server/chunks/node_modules_rxjs_dist_cjs_80c646f2._.js")
+R.c("server/chunks/node_modules_neo4j-driver-bolt-connection_lib_30188e62._.js")
+R.c("server/chunks/node_modules_neo4j-driver_lib_37c4e8f4._.js")
+R.c("server/chunks/[root-of-the-server]__3befad2c._.js")
+R.c("server/chunks/_next-internal_server_app_api_fraud-check_route_actions_f300312e.js")
+R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/fraud-check/route.js [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/fraud-check/route.js [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports
