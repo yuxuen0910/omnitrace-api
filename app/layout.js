@@ -1,7 +1,9 @@
 export const metadata = {
-    title: 'AI Advanced Risk Control',
-    description: 'AI-based Anti-Fraud Risk Control System',
+    title: 'OmniTrace API | Next-Gen Fraud Prevention',
+    description: 'Enterprise-grade fraud detection network powered by device fingerprinting and Neo4j graph database.',
 }
+
+import './globals.css';
 
 export default function RootLayout({ children }) {
     return (

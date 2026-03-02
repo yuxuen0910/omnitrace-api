@@ -5,8 +5,8 @@ export async function POST(request) {
     let session;
     try {
         const apiKey = request.headers.get('x-api-key');
-        if (!apiKey || apiKey !== process.env.LUMINA_RISK_API_KEY) {
-            return NextResponse.json({ error: 'Unauthorized: Invalid API Key' }, { status: 401 });
+        if (!apiKey || apiKey !== process.env.OMNITRACE_API_KEY) {
+            return NextResponse.json({ error: 'Unauthorized: Invalid OmniTrace API Key' }, { status: 401 });
         }
 
         const body = await request.json();

@@ -1,4 +1,4 @@
 {
-  "/api/fraud-check/route": "app/api/fraud-check/route.js",
+  "/_not-found/page": "app/_not-found/page.js",
   "/page": "app/page.js"
 }
